@@ -1,0 +1,156 @@
+{
+    "status": "success",
+    "region": "de",
+    "data": {
+        "asin": "B0CWP7M17B",
+        "product_title": "Philips Airfryer 2000 Series Hot Air Fryer, Black, 6.2 L",
+        "asp": 9229.55,
+        "currency": "INR",
+        "category_bsr": {
+            "rank": 62,
+            "category": "Home & Kitchen"
+        },
+        "subcategory_bsr": [
+            {
+                "rank": 1,
+                "category": "Air Fryers"
+            }
+        ],
+        "buy_box_seller": {
+            "seller_name": "Amazon",
+            "seller_id": "A3JWKAKR8XB7XF",
+            "ships_from": "Amazon",
+            "fulfilled_by_amazon": true
+        },
+        "other_sellers": [],
+        "other_sellers_count": 10,
+        "seller_prices": [
+            {
+                "seller_name": "Amazon",
+                "seller_id": "A3JWKAKR8XB7XF",
+                "price": 9229.55,
+                "currency": "INR",
+                "condition": "New",
+                "is_buy_box": true
+            }
+        ],
+        "availability_status": {
+            "status": "In Stock",
+            "text": "In stock",
+            "units_left": null
+        },
+        "marketplace": "amazon.de",
+        "postcode": "10115",
+        "scraped_at": "2026-12-08T19:01:29Z",
+        "product_url": "https://www.amazon.de/-/en/Airfryer-technology-functions-NA230-00/dp/B0CWP7M17B",
+        "brand": "PHILIPS",
+        "product_description": "The Philips 2000 Series 6.2L Airfryer offers advanced features for a revolutionary cooking experience. Enjoy the crispy exterior and delicate interior with a minimum of oil thanks to RapidAir technology. The cooking window allows you to effortlessly monitor the progress of your food and ensure that every dish is perfect. The compact design fits in any kitchen and holds up to 800g of chips, 8 chicken drumsticks or 800g vegetables in its 6.2 litre basket. Take command while cooking with the intuitive touchscreen interface. Set time and temperature manually or choose from 13 presets, including reheating and defrosting. Discover a variety of recipes and personalized settings with the HomeID recipe app that makes cooking easier for 93% of users. Enhance your culinary creations with the Philips 2000 Series Airfryer.",
+        "product_images": [
+            "https://m.media-amazon.com/images/I/51EASto3heL._AC_SL1000_.jpg",
+            "https://m.media-amazon.com/images/I/51cp0wrUxFL._AC_SL1000_.jpg",
+            "https://m.media-amazon.com/images/I/61fibDmSRAL._AC_SL1080_.jpg",
+            "https://m.media-amazon.com/images/I/61-NGWly8NL._AC_SL1080_.jpg",
+            "https://m.media-amazon.com/images/I/61t2M-KzdbL._AC_SL1080_.jpg",
+            "https://m.media-amazon.com/images/I/61aUY++4YIL._AC_SL1080_.jpg",
+            "https://m.media-amazon.com/images/I/61xLoCrwuYL._AC_SL1080_.jpg",
+            "https://m.media-amazon.com/images/I/61C-AdYvjbL._AC_SL1080_.jpg",
+            "https://m.media-amazon.com/images/I/617fbfhMrIL._AC_SL1080_.jpg",
+            "https://m.media-amazon.com/images/I/61pSLq9glQL._AC_SL1080_.jpg",
+            "https://m.media-amazon.com/images/I/51hVvmgoS0L._AC_SL1080_.jpg"
+        ],
+        "mrp": 15174.17,
+        "discount": {
+            "percent": 39,
+            "amount": 5944.62,
+            "text": "-39%"
+        },
+        "rating": 4.7,
+        "review_count": 5937,
+        "product_variations": {
+            "parent_asin": "B0HTXXBT45",
+            "dimensions": [
+                "size_name"
+            ],
+            "variants": [
+                {
+                    "asin": "B0D9S9Y16Y",
+                    "attributes": {
+                        "size_name": "6.2 l"
+                    },
+                    "is_selected": false
+                },
+                {
+                    "asin": "B0CWP7M17B",
+                    "attributes": {
+                        "size_name": "Standard - Gen 2 - 6.2 L"
+                    },
+                    "is_selected": true
+                },
+                {
+                    "asin": "B0D9S7R3WK",
+                    "attributes": {
+                        "size_name": "Turbo 4,2L"
+                    },
+                    "is_selected": false
+                },
+                {
+                    "asin": "B07Y238TDN",
+                    "attributes": {
+                        "size_name": "Backform mit 9 Muffinformen 6,2L"
+                    },
+                    "is_selected": false
+                },
+                {
+                    "asin": "B0D9S94PWM",
+                    "attributes": {
+                        "size_name": "7.2 L"
+                    },
+                    "is_selected": false
+                },
+                {
+                    "asin": "B0CWP6KQ4D",
+                    "attributes": {
+                        "size_name": "Standard (4,2L)"
+                    },
+                    "is_selected": false
+                }
+            ]
+        },
+        "bullet_points": [
+            "Easy touch screen with 9 pre-settings: Intuitive operation and practical presets for the optimal cooking time and duration of chips, chicken, vegetables and more.",
+            "RAPIDAIR TECHNOLOGY FOR HEALTHY COOKING: Delicious dishes with up to 90% less fat - crispy on the outside and evenly tender on the inside.",
+            "6.2L capacity & illuminated viewing window: prepare family meals and monitor progress without opening the airfryer for consistently perfect results.",
+            "Easy to clean: not only cooking is child's play, but also cleaning. No need to scrub or soak. Save time and simply put the removable parts of the airfryer in the dishwasher.",
+            "HOMEID APP: Step-by-step instructions as well as tips & tricks for perfect results. Discover hundreds of recipes tailored to your Airfryer - delicious and uncomplicated."
+        ],
+        "delivery_information": {
+            "standard": {
+                "text": "FREE delivery Saturday, 12 December",
+                "price": "FREE",
+                "date": "Saturday, 12 December"
+            },
+            "fastest": {
+                "text": "Or fastest delivery Thursday, 10 December . Order within 4 hrs 12 mins",
+                "price": null,
+                "date": "Thursday, 10 December",
+                "cutoff": "Order within 4 hrs 12 mins"
+            },
+            "text": "FREE delivery Saturday, 12 December Or fastest delivery Thursday, 10 December . Order within 4 hrs 12 mins Arrives 15 days before Christmas",
+            "deliver_to": "Berlin 10115"
+        },
+        "category_path": [
+            "Home & Kitchen",
+            "Small Kitchen Appliances",
+            "Fryers",
+            "Air Fryers"
+        ],
+        "lowest_other_offer_price": 7719.11,
+        "postcode_applied": true
+    },
+    "quality": {
+        "fields_total": 23,
+        "fields_missing": [],
+        "warnings": []
+    },
+    "took_seconds": 0.22
+}
